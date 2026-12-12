@@ -1,7 +1,7 @@
-<!-- snapshot-fingerprint: c1bb2cc26ff58ce64b5dbdb1ff8dae64f87e73e0cdfd3cec42d6a1429989c275 -->
+<!-- snapshot-fingerprint: 5e8a83af279bda8e5d2c474f250f01965dbe580d3fcf51e99c006e0e0e0bf6d3 -->
 
 ## Event Overview
 
-Across all locations, the dashboard shows 100 events at 26 venues, with dates ranging from May 15, 2026 to February 26, 2028. New York, NY has the most events.
+Across all locations, the dashboard shows 100 events at 25 venues, with dates ranging from May 15, 2026 to September 29, 2027. New York has the most events.
 
-*Generated 2026-12-11.*
+*Generated 2026-12-12.*
